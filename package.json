@@ -1,0 +1,7 @@
+{
+  "name": "dsh-agent-hub",
+  "version": "1.0.0",
+  "description": "跨 Agent 观测 + 指挥台（DSH 动态 Cordis 插件 + MCP server）",
+  "private": true,
+  "license": "MIT"
+}
